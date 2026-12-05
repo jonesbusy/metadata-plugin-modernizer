@@ -1,16 +1,16 @@
 
 # Jenkins Plugin Modernizer Report
-Generated on: 2026-12-01 14:51:56 UTC
+Generated on: 2026-12-05 00:32:20 UTC
 
 ## Overview
-- **Total Migrations**: 1461
-- **Failed Migrations**: 596
-- **Success Rate**: 59.21%
+- **Total Migrations**: 1491
+- **Failed Migrations**: 600
+- **Success Rate**: 59.76%
 
 ## Failures by Recipe
 - io.jenkins.tools.pluginmodernizer.SetupJenkinsfile: 522 failures
 - io.jenkins.tools.pluginmodernizer.UpgradeNextMajorParentVersion: 32 failures
-- io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion: 21 failures
+- io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion: 25 failures
 - io.jenkins.tools.pluginmodernizer.MigrateCommonsLang2ToLang3AndCommonText: 5 failures
 - io.jenkins.tools.pluginmodernizer.MigrateToJUnit5: 4 failures
 - io.jenkins.tools.pluginmodernizer.BanObsoleteDependencyOverrides: 3 failures
@@ -89,6 +89,7 @@ Generated on: 2026-12-01 14:51:56 UTC
 - [custom-job-icon](../custom-job-icon/reports/failed_migrations.csv)
 - [customized-build-message](../customized-build-message/reports/failed_migrations.csv)
 - [daily-quote](../daily-quote/reports/failed_migrations.csv)
+- [database-mariadb](../database-mariadb/reports/failed_migrations.csv)
 - [dependency-queue-plugin](../dependency-queue-plugin/reports/failed_migrations.csv)
 - [dingding-json-pusher](../dingding-json-pusher/reports/failed_migrations.csv)
 - [disable-failed-job](../disable-failed-job/reports/failed_migrations.csv)
@@ -260,10 +261,10 @@ Generated on: 2026-12-01 14:51:56 UTC
 
 | Status | Count | Percentage |
 |--------|-------|------------|
-| Total PRs | 694 | - |
-| Open PRs | 63 | 9.08% |
-| Closed PRs | 45 | 6.48% |
-| Merged PRs | 586 | 84.44% |
+| Total PRs | 720 | - |
+| Open PRs | 89 | 12.36% |
+| Closed PRs | 45 | 6.25% |
+| Merged PRs | 586 | 81.39% |
 
 
 *Note: No. of Migrations != No. of PRs. A migration applied may trigger force push on already opened PR.*
@@ -282,11 +283,12 @@ Generated on: 2026-12-01 14:51:56 UTC
 - **2026-05**: 18 success, 1 fail, 19 total
 - **2026-06**: 119 success, 5 fail, 124 total
 - **2026-10**: 1 success, 1 fail, 2 total
+- **2026-12**: 26 success, 4 fail, 30 total
 
 ## Tags
-- **skip-verification**: 795
-- **chore**: 795
+- **skip-verification**: 796
+- **chore**: 796
 - **dependencies**: 467
 - **migration**: 298
-- **developer**: 193
+- **developer**: 222
 - **testing**: 6
