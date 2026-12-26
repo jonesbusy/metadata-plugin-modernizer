@@ -14,11 +14,15 @@
   "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToLatestJava8CoreVersion",
   "migrationStatus": "success",
   "pullRequestUrl": "https://github.com/jenkinsci/icescrum-plugin/pull/4",
-  "pullRequestStatus": "open",
+  "pullRequestStatus": "closed",
   "dryRun": false,
   "additions": 16,
   "deletions": 11,
   "changedFiles": 4,
   "key": "2026-12-02T14-25-45.json",
-  "path": "metadata-plugin-modernizer/icescrum/modernization-metadata"
+  "path": "metadata-plugin-modernizer/icescrum/modernization-metadata",
+  "checkRuns": {},
+  "checkRunsSummary": "success",
+  "defaultBranch": "master",
+  "defaultBranchLatestCommitSha": "3df1851f598e95dd31d5444d46bdc4c3bf947a9a"
 }
