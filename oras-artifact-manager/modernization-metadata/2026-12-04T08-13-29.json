@@ -14,11 +14,30 @@
   "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
   "migrationStatus": "success",
   "pullRequestUrl": "https://github.com/jenkinsci/oras-artifact-manager-plugin/pull/15",
-  "pullRequestStatus": "open",
+  "pullRequestStatus": "merged",
   "dryRun": false,
   "additions": 2,
   "deletions": 2,
   "changedFiles": 1,
   "key": "2026-12-04T08-13-29.json",
-  "path": "metadata-plugin-modernizer/oras-artifact-manager/modernization-metadata"
+  "path": "metadata-plugin-modernizer/oras-artifact-manager/modernization-metadata",
+  "checkRuns": {
+    "CPD": "success",
+    "CheckStyle": "success",
+    "Code Coverage": "success",
+    "ESLint": "success",
+    "Java Compiler": "success",
+    "JavaDoc": "success",
+    "Jenkins": "failure",
+    "Jenkins Security Scan": "success",
+    "Open Tasks Scanner": "success",
+    "PMD": "success",
+    "SpotBugs": "success",
+    "Tests / linux-25 / Build (linux-25)": "success",
+    "Tests / windows-21 / Build (windows-21)": "failure",
+    "security-scan / scan": "success"
+  },
+  "checkRunsSummary": "failure",
+  "defaultBranch": "main",
+  "defaultBranchLatestCommitSha": "168e4ffe2e67b9ce92a15c9ebeb8dfcf6c2aec52"
 }
